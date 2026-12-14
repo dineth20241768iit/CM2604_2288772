@@ -1,2 +1,3 @@
-# CM2604 Coursework Semester 1
----
+# CM2604 - Machine learning coursework
+
+## Approach
