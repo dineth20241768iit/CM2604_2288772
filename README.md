@@ -4,7 +4,7 @@
 ---
 
 ## Project structure
-``` powershell
+```text
 data/raw/              original CSV (never edited)
 data/processed/        cleaned data written by notebook 01
 notebooks/             01 corpus preparation + EDA | 02 modelling + evaluation | 03 ethics + monitoring
