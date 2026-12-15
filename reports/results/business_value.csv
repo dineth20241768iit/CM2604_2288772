@@ -1,0 +1,4 @@
+,churners reached,customers contacted,net benefit ($)
+Contact nobody,0.0,0.0,0.0
+Contact everyone,374.0,1409.0,27920.0
+Contact model-flagged,297.0,554.0,33470.0

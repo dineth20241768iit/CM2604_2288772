@@ -1,0 +1,7 @@
+Setting,Model,Best params,CV F1 (val),CV F1 std,CV F1 (train),Gap,Candidates,OOF threshold
+base,KNN,"{'n_neighbors': 71, 'p': 1, 'weights': 'uniform'}",0.6089,0.0266,0.6188,0.0099,48,0.39
+base,Logistic Regression,"{'alpha': 100.0, 'class_weight': 'balanced', 'l1_ratio': 0.0}",0.6311,0.0215,0.6305,-0.0006,24,0.55
+base,Random Forest,"{'n_estimators': 200, 'min_samples_leaf': 3, 'max_features': 'sqrt', 'max_depth': 10, 'class_weight': 'balanced'}",0.6374,0.0144,0.7481,0.1107,30,0.5
+engineered,KNN,"{'n_neighbors': 51, 'p': 1, 'weights': 'uniform'}",0.6019,0.0272,0.61,0.0081,48,0.36
+engineered,Logistic Regression,"{'alpha': 100.0, 'class_weight': 'balanced', 'l1_ratio': 0.0}",0.6311,0.0208,0.6348,0.0038,24,0.53
+engineered,Random Forest,"{'n_estimators': 400, 'min_samples_leaf': 3, 'max_features': 'sqrt', 'max_depth': None, 'class_weight': 'balanced'}",0.6369,0.0139,0.8223,0.1855,30,0.5

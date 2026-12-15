@@ -1,0 +1,6 @@
+feature,definition,EDA motivation
+num_services,Count of 6 add-on services,"Protective services (TechSupport, OnlineSecurity) lower churn; one count summarises engagement."
+tenure_group,Bands 0-12/13-24/25-48/49-72 months,Churn falls steeply and non-linearly with tenure; bands let LR/KNN model it.
+charges_per_service,MonthlyCharges / (num_services + 1),"Separates customers paying a lot for little (high fiber price, few add-ons)."
+auto_pay,1 if payment method is automatic,Electronic-check payers churn most; automatic payment is a retention signal.
+charge_change,MonthlyCharges - TotalCharges/tenure,Positive = bill grew versus historical average (price-rise sensitivity).

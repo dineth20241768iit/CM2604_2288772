@@ -1,0 +1,5 @@
+,"Test period (real, no shift)","SIMULATED shift (newer, pricier customers)"
+tenure,0.007,2.269
+MonthlyCharges,0.012,1.644
+TotalCharges,0.008,0.863
+predicted P(churn),0.01,0.266

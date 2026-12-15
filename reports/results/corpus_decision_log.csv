@@ -1,0 +1,10 @@
+Issue,Evidence,Decision,Justification
+TotalCharges stored as text,"11 blank strings; all have tenure == [0] (new customers, not yet billed)","Convert to float, set the blanks to 0",Zero is the true billed amount. Mean imputation would invent revenue; dropping would lose rows.
+Identifier column,customerID is unique (no information beyond row identity),Drop,An ID cannot generalise and would let tree models memorise rows.
+Redundant category levels,'No internet service' (x6 columns) and 'No phone service' (MultipleLines) repeat InternetService / PhoneService,Collapse both to 'No',Removes duplicated information and perfect collinearity between dummies.
+Inconsistent binary encoding,"SeniorCitizen is 0/1, all other binary columns are Yes/No",Encode all binary columns as 0/1,One consistent scheme; no information lost.
+Duplicate rows,22 rows duplicate another row once the ID is removed,Keep,Identical service/contract profiles are plausible for different customers; they are 0.3% of the data. Risk of train/test overlap noted in Limitations.
+Outliers,"IQR rule flags {'tenure': 0, 'MonthlyCharges': 0, 'TotalCharges': 0}",Keep everything,"No extreme values; ranges are plausible (tenure 0-72, charges 18-119). Removing real customers would bias the sample."
+Class imbalance,26.5% churn,Stratified split; recall/F1/PR-AUC as headline metrics; class weights; threshold tuning,Accuracy would reward predicting 'stay' for everyone (73.5%).
+Sensitive attributes,gender and SeniorCitizen present,Drop gender from the models; keep SeniorCitizen but audit it,See section 3 and notebook 03.
+Collinearity,TotalCharges ~ tenure x MonthlyCharges (see below),"Keep, but regularise LR and report VIF",RF is robust to it; LR needs L2/L1 shrinkage.

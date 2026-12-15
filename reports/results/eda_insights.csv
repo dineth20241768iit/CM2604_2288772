@@ -1,0 +1,8 @@
+Finding,Evidence,Modelling implication
+Class imbalance,26.5% of customers churn; predicting 'stay' for everyone scores 73.5% accuracy.,Stratified split; do not rely on accuracy; use recall / F1 / PR-AUC; class weights; threshold tuning.
+Contract type dominates,"Churn: month-to-month 42.7%, one-year 11.3%, two-year 2.8%. Top associations: Contract, InternetService, PaymentMethod.",Expect contract to be the strongest feature; keep as one-hot.
+Tenure and bill size,Median tenure: churned 10 vs stayed 38 months; median monthly charge 80 vs 64.,"Standardise for KNN/LR (different scales); tenure effect is non-linear (churn 47% in months 0-12 -> 10% after month 48), motivating tenure bands."
+Fiber optic and e-check,Fiber churn 41.9% vs DSL 19.0%; electronic check 45.3% vs automatic ~16%.,Add auto_pay feature; interaction fiber x month-to-month is strong -> favours non-linear models (RF).
+Support services protect,Churn without tech support 31.2% vs with 15.2%.,Engineer num_services.
+Multicollinearity,"VIF: tenure 5.8, MonthlyCharges 3.2, TotalCharges 9.5; corr(tenure, TotalCharges) = 0.83.",Regularise LR (L1/L2); RF unaffected. TotalCharges kept but monitored.
+Sensitive attributes,"Gender churn {'Female': 0.269, 'Male': 0.262} (p=0.49); senior citizens churn 41.7% vs 23.6%.","Drop gender (no signal, protected). Keep SeniorCitizen but audit fairness (notebook 03)."

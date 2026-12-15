@@ -1,0 +1,22 @@
+column,raw dtype,n unique,role
+customerID,str,7043,identifier
+gender,str,2,demographic
+SeniorCitizen,int64,2,demographic
+Partner,str,2,demographic
+Dependents,str,2,demographic
+tenure,int64,73,numeric (tenure)
+PhoneService,str,2,service
+MultipleLines,str,3,service
+InternetService,str,3,service
+OnlineSecurity,str,3,service
+OnlineBackup,str,3,service
+DeviceProtection,str,3,service
+TechSupport,str,3,service
+StreamingTV,str,3,service
+StreamingMovies,str,3,service
+Contract,str,3,contract/billing
+PaperlessBilling,str,2,contract/billing
+PaymentMethod,str,4,contract/billing
+MonthlyCharges,float64,1585,numeric (charges)
+TotalCharges,str,6531,numeric (charges)
+Churn,str,2,numeric (charges)

@@ -1,0 +1,4 @@
+feature,median (stayed),median (churned),Mann-Whitney p
+tenure,38.0,10.0,0.0
+MonthlyCharges,64.425,79.65,0.0
+TotalCharges,1679.525,703.55,0.0

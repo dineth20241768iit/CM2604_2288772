@@ -1,0 +1,7 @@
+Comparison,Metric,Value,95% CI low,95% CI high
+Senior vs Not senior,disparate impact (sel. rate ratio),1.881,1.651,2.154
+Senior vs Not senior,TPR gap,0.141,0.058,0.219
+Senior vs Not senior,FPR gap,0.231,0.141,0.326
+Female vs Male,disparate impact (sel. rate ratio),0.985,0.861,1.131
+Female vs Male,TPR gap,-0.035,-0.124,0.046
+Female vs Male,FPR gap,-0.018,-0.076,0.036

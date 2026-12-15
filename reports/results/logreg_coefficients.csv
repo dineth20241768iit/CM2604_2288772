@@ -1,0 +1,26 @@
+,0
+tenure,-0.614
+Contract_Two year,-0.465
+InternetService_No,-0.38
+PhoneService,-0.363
+OnlineSecurity,-0.338
+TechSupport,-0.306
+Dependents,-0.201
+Contract_One year,-0.17
+PaymentMethod_Credit card (automatic),-0.155
+PaymentMethod_Bank transfer (automatic),-0.146
+OnlineBackup,-0.142
+PaymentMethod_Mailed check,-0.124
+InternetService_DSL,-0.104
+TotalCharges,-0.094
+DeviceProtection,-0.076
+Partner,-0.066
+MultipleLines,0.091
+StreamingTV,0.095
+StreamingMovies,0.101
+SeniorCitizen,0.146
+PaymentMethod_Electronic check,0.253
+PaperlessBilling,0.254
+InternetService_Fiber optic,0.312
+Contract_Month-to-month,0.464
+MonthlyCharges,0.469

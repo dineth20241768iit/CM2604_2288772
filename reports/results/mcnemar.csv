@@ -1,0 +1,4 @@
+Pair,McNemar p
+KNN vs Logistic Regression,0.5118
+KNN vs Random Forest,0.8284
+Logistic Regression vs Random Forest,0.4262
