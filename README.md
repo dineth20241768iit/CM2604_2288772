@@ -12,7 +12,6 @@ src/_2288772/          reusable code: config, data (cleaning + feature engineeri
 reports/figures/       every figure used in the report (PNG, 200 dpi)
 reports/results/       every table as CSV (metrics, tuning, fairness, drift ...)
 models/                final_model.joblib (selected pipeline + threshold)
-REPORT_GUIDE.md        how to write the report from these results
 export_appendix.py     exports all source code as text for the report appendix
 ```
 ## Reproduce
